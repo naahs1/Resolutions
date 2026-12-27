@@ -219,5 +219,5 @@ if __name__ == "__main__":
     print(daily_streaks(CHECKINS, "read", "2027-01-21"))
     print(freeze_streaks(CHECKINS, "read", "2027-01-21"))
     print(weekly_streaks(CHECKINS, "read", 3, "2027-01-21"))
-    print(clean_log(CHECKINS, GOALS, "2027-01-21"))
-    print(report(CHECKINS, GOALS, "2027-01-21"))
+    print(clean_log(RAW_LOG, GOALS, "2027-01-21"))
+    print(report(RAW_LOG, GOALS, "2027-01-21"))
